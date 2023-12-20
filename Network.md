@@ -18,7 +18,7 @@ We have a 'packets/' folder where you can find all packet classes. At the root o
 
 This is our packet class. We have an enum that represents the type of the packet. To understand more about this class, refer to the RFC that we have used. In the RFC, you can find our header and all the packets that have been implemented.
 
-[Click here to see the RFC.](rfc-656.md)
+[Click here to see the RFC.](RFC-42656)
 
 ```C++
 enum PacketType {
