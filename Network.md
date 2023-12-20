@@ -4,8 +4,6 @@ The network is implemented as a static library in C++. This library uses Asio, a
 
 This wiki will delve into understanding the network's operation and its architecture. We will explore the available protocols, including RFCs, and learn how to incorporate new packets.
 
----
-
 ## Architecture
 
 We have a 'packets/' folder where you can find all packet classes. At the root of 'src/', we have a 'PacketFactory' where we create all packets from the buffer. Additionally, we have 'UDP,' 'UDPClient,' and 'UDPServer' to simplify the protocol.
