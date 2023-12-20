@@ -8,9 +8,9 @@ This wiki will delve into understanding the network's operation and its architec
 
 We have a 'packets/' folder where you can find all packet classes. At the root of 'src/', we have a 'PacketFactory' where we create all packets from the buffer. Additionally, we have 'UDP,' 'UDPClient,' and 'UDPServer' to simplify the protocol.
 
-[Click here to see how the 'UDPServer' and 'UDPClient' work.](UDP.md)
+[Click here to see how the 'UDPServer' and 'UDPClient' work.](#UDP)
 
-[Click here to learn how to create another packet.](createPacket.md)
+[Click here to learn how to create another packet.](#CreateNewPacket)
 
 ### Packet
 
@@ -148,7 +148,7 @@ uint8_t Packet::getPacketTypeFromBuffer(std::vector<char> &buffer)
 
 We currently have a large switch case. If you need to add another packet, please include it in this switch case.
 
-[Click here to learn how to create another packet.](createPacket.md)
+[Click here to learn how to create another packet.](#CreateNewPacket)
 
 ```C++
 std::unique_ptr<Packet> PacketFactory::createPacket(std::vector<char> &buffer, std::size_t bytesReceived)
