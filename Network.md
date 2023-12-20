@@ -217,6 +217,87 @@ std::unique_ptr<Packet> PacketFactory::createPacket(std::vector<char> &buffer, s
 
 ## CreateNewPacket
 
+To create a new packet you need to create an cpp and hpp file in the folder named packets. To follow our convention, you need to named your packed firstly with "Packet" and after the name, like "PacketPing" for example.
+
+For example if we would like to an the PacketHelloServer, in the rfc, it take an float for the version and and string for the project name. So the hpp must be like this :
+
+```C++
+namespace RType::Network
+{
+    class PacketHelloServer : public Packet
+    {
+    public:
+        PacketHelloServer(float version, std::string projectName);
+        PacketHelloServer(std::vector<char> &buffer, uint32_t size, uint8_t type);
+        ~PacketHelloServer() override = default;
+
+        std::vector<char> serializeData() const override;
+
+        float getVersion() const { return m_version; };
+        std::string getProjectName() const { return m_projectName; };
+
+    private:
+        float m_version;
+        std::string m_projectName;
+    };
+} // namespace RType::Network
+```
+
+Be careful it's really important to stay in the "RType::Network" namespace !
+And next implement their function in an cpp file. For example :
+
+```C++
+namespace RType::Network
+{
+    PacketHelloServer::PacketHelloServer(float version, std::string projectName)
+        : Packet(PacketType::HELLOSERVER), m_version(version), m_projectName(projectName)
+    {
+        m_dataSize = sizeof(float) + m_projectName.size();
+    }
+
+    PacketHelloServer::PacketHelloServer(std::vector<char> &buffer, uint32_t size, uint8_t type)
+        : Packet(buffer, size, type)
+    {
+        const char *data = buffer.data();
+
+        data += getHeaderSize();
+        std::memcpy(&m_version, data, sizeof(float));
+        data += sizeof(float);
+        m_projectName = std::string(data);
+    }
+
+    std::vector<char> PacketHelloServer::serializeData() const
+    {
+        std::vector<char> buffer;
+
+        buffer.resize(sizeof(float) + m_projectName.size());
+        char *data = buffer.data();
+
+        std::memcpy(data, &m_version, sizeof(float));
+        data += sizeof(float);
+
+        std::memcpy(data, m_projectName.c_str(), m_projectName.size());
+
+        return buffer;
+    }
+
+} // namespace RType::Network
+```
+
+Next, go to the "PacketFactory.cpp" and in the switch case add another case but with your packet. So with this example we add this in the switch :
+
+```C++
+case PacketType::HELLOSERVER:
+    packet = std::make_unique<PacketHelloServer>(buffer, packetSize, packetType);
+    break;
+```
+
+Think to add the include in the "PacketFactory.hpp" like :
+
+```C++
+#include "packets/PacketHelloServer.hpp"
+```
+
 ---
 
 ## UDP
