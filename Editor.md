@@ -1,0 +1,341 @@
+# Editor Tutorial
+
+## Descritpion
+
+The editor of the r-type Epitech project is a usefull tool that permise users to develop a little games easily like a really lighter version of unity.
+
+In this tutorial you will see how to use the editor to create **entities**, **prefabs**, **scene** or how to add some **script**, at the end of this tutorial you'll be able to completely understand how the editor works and what you can actually do with it.
+
+**Here are all the steps of the tutorial:**
+
+- [How to start a project ?](#how-to-start-a-project)
+- [How to create your first entity ?](#how-to-create-your-first-entity)
+- [How to configure your entity ?](#how-to-configure-your-entity)
+- [What is a prefab ?](#what-is-a-prefab)
+- [How to add a script to your entity ?](#how-to-add-a-script-to-your-entity)
+- [Some shortcuts](#some-shortcuts)
+- [All Components](#all-components)
+
+## How to start a project
+
+### Create a new project
+
+To begin a new project you first need set up and run the project *(don't hesitate to take a look on the readme if you don't know how to do it)*. Next you have to click on the **"Create Project"** case on the top left of the window in the center of the screen.
+
+![Create project](docs/assets/editor/create-project.png)
+
+Then you have to choose a name for your project and a path where you want to save it. To make it first click on the button **Pick a path** and choose the path where you want to save your project. Then you can choose a name for your project in the text field **Project name**.
+
+You should have something like this:
+
+![Create project fill](docs/assets/editor/create-project-fill.png)
+
+Finally click on the button **Create** to create your project.
+
+### Open a project
+
+To open a project you first need set up and run the project *(don't hesitate to take a look on the readme if you don't know how to do it)*. Next you have to click on the **"Pick a path"** button and then load it by clicking on the second button **"Load"**.
+
+![Load project](docs/assets/editor/load-project.png)
+
+### Succesfully open a project
+
+If you have successfully open a project you should have something like this:
+
+![Editor](docs/assets/editor/editor.png)
+
+## How to create your first entity
+
+Now that you have created your project you can start to create your first entity. To do it you have to click on the **"Add Entity"** button on the top right of the window in the center of the screen.
+
+You should have something like this:
+
+![Add entity](docs/assets/editor/add-entity.png)
+
+If you click on the Entity you should see some details about it on the left of the screen :
+
+![Entity details](docs/assets/editor/entity-details.png)
+
+To learn about what you can do with the entity details go to the section [How to configure your entity](#how-to-configure-your-entity).
+
+## How to configure your entity
+
+Congratulations you have created your first entity ! Now you can configure it to make it look like what you want.
+
+To do it we will take a look on the **inspector** on the left of the screen as you just saw above.
+
+In the inspector you can see some details about your entity like his **Tag**, or all about our first component **Transorm**.
+
+To configure a simple first visible entity you first need to change the **Tag** of your entity to **"Player"**. To do it you just have to click on the **Tag** field and write **"Player"** for our tutorial.
+
+You should have something like this:
+
+![Inspector Player](docs/assets/editor/inspector-player.png)
+
+Then we will represent our player entity with a simple circle. To do it we will click on the button **Add Component** *(see the picture above)* and then click on the **CircleShape** component.
+
+![Inspector Player](docs/assets/editor/inspector-circleShape.png)
+
+Now with the **CircleShape** component added you can see some details about it on the inspector. To configure it we will change the **Radius** to **"50"** and the **Color** to **"255, 0, 0"** *(red)*. We will also change the position of the entity to **"100, 100"** using the component **Transform**.
+
+![Player Start](docs/assets/editor/player-start.png)
+
+Don't hesitate to add some other components to your entity to make it look like what you want.
+
+### Components
+
+here is the list of all the components you can add to your entity:
+
+- [CircleShape](#circleshape)
+- [Transform](#transform)
+- [Drawable](#drawable)
+- [RigidBody](#rigidbody)
+- [Script](#script)
+- [Controllable](#controllable)
+
+Now we will take few seconds to register the settings of our new **Tag Player** entity as a [Prefab](#what-is-a-prefab) to be able to use it later.
+
+## What is a prefab
+
+A **prefab** is a template of an entity that you can use later in your project.
+
+To create a prefab you first need to create an entity and configure it like you want. Then you have to click on the button **Add Prefab** on the top right of the **Inspector**.
+
+![Inspector Player](docs/assets/editor/inspector-player.png)
+![Register Prefab](docs/assets/editor/register-prefab.png)
+
+To load a prefab you just have to click on the other button of the **Inspector** *(down arrow)*. **Caution** if you load a prefab you will lose all the changes you have made on your entity.
+
+When you have created a prefab you can use it in your project by exploring the **AssetExpolrer**.
+
+![Asset Explorer](docs/assets/editor/asset-explorer.png)
+
+To find the prefab you have created you just have to click on the **assets** folder and then you will see new folders, click on **prefabs**. You should see your prefab here.
+
+then drag and drop your prefab on the **Scene** to use it.
+
+If your **AssetExplorer** have some problems *(as follow)* to refresh you can click on the button **Refresh** on the top left of the **AssetExplorer**.
+
+![Asset Explorer](docs/assets/editor/problem-assetsexplorer.png)
+
+When you have successfully find your prefab you can now drag it to the **Scene** to use it if you want to add another entity to your scene as player 2 for example.
+
+![Asset Explorer](docs/assets/editor/drag.gif)
+
+## How to add a script to your entity
+
+Now we will see something more interesting, how to add a script to your entity.
+
+This is the main feature of the editor, it allows you to add some scripts to your entity to make it move, shoot, or do whatever you want.
+
+To add a script to your entity you first need to create a script component if you don't know how to add a new component [add a component](#how-to-configure-your-entity).
+
+Then you have to add in one of the section provided by the **Inspector** a path to your script.
+
+you inspector should looks like this:
+
+![Add script](docs/assets/editor/script-component.png)
+
+Then with your favorite text editor or ide you can open a new the script name **"player.lua"** and start to write some code.
+
+```lua
+function update(e)
+    local transform = getComponentTransform(e)
+
+    transform.position.x = transform.position.x + 1
+end
+
+-- we can also add other functions that will be called by the engine
+
+-- function start(e)
+-- when the entity is created
+-- end
+
+-- function onCollision(e)
+-- when we want to handle collision and add event on collision
+-- end
+
+-- function updateServer(e)
+-- when we want to update the entity on the server
+-- end
+
+-- function destroy(e)
+-- when we want to destroy the entity
+-- end
+
+```
+
+When you have finished to write your script you can save it and go back to the editor.
+
+Reload the AssetExplorer by clicking on the button **Refresh** on the top left of the **AssetExplorer**.
+
+And then your entity should move like this:
+
+![Add script](docs/assets/editor/script.gif)
+
+### Going further with script
+
+Now that you know how to add a script to your entity you can go further and add some more complex script to your entity.
+
+Someting to know that is really important is that you can't use all the lua library in your script, you can only use the library provided by the engine.
+
+Another important thing is that you can get some components of your entity to use them in your script.
+
+Here is the list of all the components you can get in your script:
+
+- [Transform](#transform)
+- [Drawable](#drawable)
+- [RigidBody](#rigidbody)
+- [Script](#script)
+- [Controllable](#controllable)
+
+Fill free to add some other functions to your script to make it look like what you want and avoid coding all the logic of your game in the **update** function.
+
+## All Components
+
+### CircleShape
+
+The **CircleShape** component is a component that allows you to draw a circle on your entity.
+
+### Transform
+
+The **Transform** component is a component that allows you to change the position, rotation and scale of your entity.
+
+You can also get the position, rotation and scale of your entity in your script.
+
+```lua
+
+function update(e)
+    local transform = getComponentTransform(e)
+
+    print(transform.position.x) -- print the x position of the entity
+    print(transform.position.y) -- print the y position of the entity
+    print(transform.scale.x) -- print the x scale of the entity
+    print(transform.scale.y) -- print the y scale of the entity
+    print(transform.rotation.x) -- print the x rotation of the entity
+    print(transform.rotation.y) -- print the y rotation of the entity
+end
+
+```
+
+### Drawable
+
+The **Drawable** component is a component that allows you to set the sprite of your entity.
+
+You can get a lot of information about the sprite of your entity in your script.
+
+```lua
+function update(e)
+    local drawable = getComponentDrawable(e)
+
+    print(drawable.floatRect.left) -- print the left position of the sprite
+    print(drawable.floatRect.top) -- print the top position of the sprite
+    print(drawable.floatRect.width) -- print the width of the sprite
+    print(drawable.floatRect.height) -- print the height of the sprite
+
+    print(drawable.frameDuration) -- print the frame duration of the sprite
+    print(drawable.frameCount) -- print the frame count of the sprite
+    print(drawable.leftDecal) -- print the current frame of the sprite
+    print(drawable.startPosition) -- print the start position of the sprite
+    print(drawable.isAnimated) -- print if the sprite is animated
+    print(drawable.autoPlay) -- print if the sprite is autoPlay
+    print(drawable.currentFrame) -- print the current frame of the sprite
+
+    local time = getElapsedTimeAnimation(e)
+
+    print(time) -- print the time since the script is loaded
+
+    restartClockAnimation(e) -- restart the clock of the script
+
+end
+
+```
+
+### RigidBody
+
+The **RigidBody** component is a component that allows you to set the physic of your entity.
+
+You can get a lot of information about the physic of your entity in your script.
+
+```lua
+function update(e)
+
+    local rigidBody = getComponentRigidBody(e)
+
+    print(rigidBody.velocity.x) -- print the x velocity of the entity
+    print(rigidBody.velocity.y) -- print the y velocity of the entity
+
+    print(rigidBody.acceleration.x) -- print the x acceleration of the entity
+    print(rigidBody.acceleration.y) -- print the y acceleration of the entity
+
+    print(rigidBody.mass) -- print the mass of the entity
+    print(rigidBody.useGravity) -- print if the entity use gravity
+    print(rigidBody.isKinematic) -- print if the entity is kinematic
+
+```
+
+### Script
+
+The **Script** component is a component that allows you to add a script to your entity.
+
+You can get a one information about the script of your entity in your script.
+Thanks to this component you can also restart the clock of your script or get the time since the script is loaded.
+
+```lua
+
+function update(e)
+    local time = getElapsedTimeScript(e)
+
+    print(time) -- print the time since the script is loaded
+
+    restartClockScript(e) -- restart the clock of the script
+end
+```
+
+### Controllable
+
+The **Controllable** component is a component that allows you to control your entity with the keyboard.
+
+Thanks to this component you can keybind some keys to make your entity move.
+
+For example if you want to move an Entity with the **Z**, **Q**, **S**, **D** keys you can do it like this:
+
+- You will first set the **Controllable** component to your entity, then you will set the **keyUp** to **Z**, **keyLeft** to **Q**, **keyDown** to **S** and **keyRight** to **D**.
+
+- Then you will create a script component and add it to your entity.
+
+If you code your scipt as follow and then add it to you **entity** and just before you added to it a component **Controllable** keybinds will be automatically set.
+
+The script will look like this:
+
+```lua
+
+function update(e)
+    local transform = getComponentTransform(e)
+    local controllable = getComponentControllable(e)
+
+    if controllable.keyUp then
+        transform.position.y = transform.position.y - 1
+    end
+
+    if controllable.keyLeft then
+        transform.position.x = transform.position.x - 1
+    end
+
+    if controllable.keyDown then
+        transform.position.y = transform.position.y + 1
+    end
+
+    if controllable.keyRight then
+        transform.position.x = transform.position.x + 1
+    end
+end
+
+```
+
+## Some shortcuts
+
+- **Ctrl + S** : Save a scene
+- **Ctrl + L** : Load a scene
+- **Ctrl + D** : Set a default scene
+- **Ctrl + P** : Pause the runtime
