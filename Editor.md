@@ -151,7 +151,7 @@ end
 -- when the entity is created
 -- end
 
--- function onCollision(e)
+-- function onCollision(e, other)
 -- when we want to handle collision and add event on collision
 -- end
 
@@ -338,4 +338,4 @@ end
 - **Ctrl + S** : Save a scene
 - **Ctrl + L** : Load a scene
 - **Ctrl + D** : Set a default scene
-- **Ctrl + P** : Pause the runtime
+- **Ctrl + P** : Pause/Unpause the runtime
