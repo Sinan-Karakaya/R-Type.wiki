@@ -22,13 +22,14 @@ In this tutorial you will see how to use the editor to create **entities**, **pr
 
 To begin a new project you first need set up and run the project *(don't hesitate to take a look on the readme if you don't know how to do it)*. Next you have to click on the **"Create Project"** case on the top left of the window in the center of the screen.
 
-![Create project](docs/assets/editor/create-project.png)
+![create-project](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/12cdc98e-389f-4a6d-b89a-afba31843c81)
+
 
 Then you have to choose a name for your project and a path where you want to save it. To make it first click on the button **Pick a path** and choose the path where you want to save your project. Then you can choose a name for your project in the text field **Project name**.
 
 You should have something like this:
 
-![Create project fill](docs/assets/editor/create-project-fill.png)
+![create-project-fill](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/98286ebf-a8f5-4da6-8191-00a08cbeaf46)
 
 Finally click on the button **Create** to create your project.
 
@@ -36,13 +37,13 @@ Finally click on the button **Create** to create your project.
 
 To open a project you first need set up and run the project *(don't hesitate to take a look on the readme if you don't know how to do it)*. Next you have to click on the **"Pick a path"** button and then load it by clicking on the second button **"Load"**.
 
-![Load project](docs/assets/editor/load-project.png)
+![load-project](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/8298bb80-38e8-4bc8-b095-dd5c25f07507)
 
 ### Succesfully open a project
 
 If you have successfully open a project you should have something like this:
 
-![Editor](docs/assets/editor/editor.png)
+![editor](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/fd13b595-3562-4dc8-bdb4-cc576710601b)
 
 ## How to create your first entity
 
@@ -50,11 +51,11 @@ Now that you have created your project you can start to create your first entity
 
 You should have something like this:
 
-![Add entity](docs/assets/editor/add-entity.png)
+![add-entity](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/cbf87755-f1cc-4845-9ece-f591baf197a0)
 
 If you click on the Entity you should see some details about it on the left of the screen :
 
-![Entity details](docs/assets/editor/entity-details.png)
+![entity-details](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/9f3b6f88-3f02-46a3-ab6a-049188852a1a)
 
 To learn about what you can do with the entity details go to the section [How to configure your entity](#how-to-configure-your-entity).
 
@@ -70,15 +71,15 @@ To configure a simple first visible entity you first need to change the **Tag** 
 
 You should have something like this:
 
-![Inspector Player](docs/assets/editor/inspector-player.png)
+![inspector-player](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/ee5d0ad0-04ce-4279-bde6-c66a32430be6)
 
 Then we will represent our player entity with a simple circle. To do it we will click on the button **Add Component** *(see the picture above)* and then click on the **CircleShape** component.
 
-![Inspector Player](docs/assets/editor/inspector-circleShape.png)
+![inspector-circleShape](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/cd1fad0d-c6a9-4436-a39a-9bfbe77db7e5)
 
 Now with the **CircleShape** component added you can see some details about it on the inspector. To configure it we will change the **Radius** to **"50"** and the **Color** to **"255, 0, 0"** *(red)*. We will also change the position of the entity to **"100, 100"** using the component **Transform**.
 
-![Player Start](docs/assets/editor/player-start.png)
+![player-start](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/3e3eedf5-e018-488b-b610-5cf1b0a317d1)
 
 Don't hesitate to add some other components to your entity to make it look like what you want.
 
@@ -101,14 +102,14 @@ A **prefab** is a template of an entity that you can use later in your project.
 
 To create a prefab you first need to create an entity and configure it like you want. Then you have to click on the button **Add Prefab** on the top right of the **Inspector**.
 
-![Inspector Player](docs/assets/editor/inspector-player.png)
-![Register Prefab](docs/assets/editor/register-prefab.png)
+![inspector-player](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/b7bf85b0-353b-4601-a956-1d9d15d3e52b)
+![register-prefab](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/dac2ef30-d178-4339-b278-93ec8be675f1)
 
 To load a prefab you just have to click on the other button of the **Inspector** *(down arrow)*. **Caution** if you load a prefab you will lose all the changes you have made on your entity.
 
 When you have created a prefab you can use it in your project by exploring the **AssetExpolrer**.
 
-![Asset Explorer](docs/assets/editor/asset-explorer.png)
+![asset-explorer](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/4b04189e-22c7-484b-ae1c-b98946a1f613)
 
 To find the prefab you have created you just have to click on the **assets** folder and then you will see new folders, click on **prefabs**. You should see your prefab here.
 
@@ -116,11 +117,11 @@ then drag and drop your prefab on the **Scene** to use it.
 
 If your **AssetExplorer** have some problems *(as follow)* to refresh you can click on the button **Refresh** on the top left of the **AssetExplorer**.
 
-![Asset Explorer](docs/assets/editor/problem-assetsexplorer.png)
+![problem-assetsexplorer](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/57baad7c-fede-4842-9509-a017099d6513)
 
 When you have successfully find your prefab you can now drag it to the **Scene** to use it if you want to add another entity to your scene as player 2 for example.
 
-![Asset Explorer](docs/assets/editor/drag.gif)
+![drag](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/1315ff0a-fbfc-46ed-82cc-a43a11173a86)
 
 ## How to add a script to your entity
 
@@ -134,7 +135,7 @@ Then you have to add in one of the section provided by the **Inspector** a path 
 
 you inspector should looks like this:
 
-![Add script](docs/assets/editor/script-component.png)
+![script-component](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/52143429-d749-4d75-b182-775494cbc22a)
 
 Then with your favorite text editor or ide you can open a new the script name **"player.lua"** and start to write some code.
 
@@ -171,7 +172,7 @@ Reload the AssetExplorer by clicking on the button **Refresh** on the top left o
 
 And then your entity should move like this:
 
-![Add script](docs/assets/editor/script.gif)
+![script](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/150100bc-c05c-4434-84c3-e02324d1406e)
 
 ### Going further with script
 
