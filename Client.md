@@ -13,4 +13,4 @@ SERVER_PORT=4242
 ```
 If this file does not exist, it will be automatically created with these default values.
 
-Lancez ensuite le client et profitez du jeu :)
+Then launch the client and enjoy the game :)
