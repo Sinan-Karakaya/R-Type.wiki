@@ -6,9 +6,22 @@ You want to implement your own protocol, [click here](#create-your-own-protocol-
 
 # Create a multiplayer game with our protocol
 
-Our network protocol works via UDP with a Packet system. Its overall operation and all packets are described in [RFC-42656](https://github.com/Sinan-Karakaya/R-Type/blob/main/docs/rfc-42656.txt).
+Our network protocol works via UDP with a Packet system. Its overall operation and all packets are described in [RFC-42656](https://github.com/Sinan-Karakaya/R-Type/blob/main/docs/rfc-42656.txt). \
+You must use the client and server provided with the Runtime or create your own, implementing the ClientNetworkHandler and the ServerNetworkHandler. [Learn more about the NetworkHandler](https://github.com/Sinan-Karakaya/R-Type/wiki/Runtime#network-integration).
 
+When creating your game, the network will allow you to carry out several communications between a client and the server. \
+## Send a player's position
+It is possible to send the player's position to the server in this way:
+```Lua
+sendPosToServer(e) -- e corresponding to entity
+```
 
-
+When a position is received by the server, the `onEntityMove` function is called. It must be located in the script corresponding to the entity to be correctly called. \
+The position of the entity is not automatically updated if the script attached to the entity contains an `onEntityMove` function.
+```Lua
+function onEntityMove(e, x, y, dx, dy)
+    -- do some stuff with new position, like assign position to entity
+end
+```
 
 # Create your own protocol and implement it
