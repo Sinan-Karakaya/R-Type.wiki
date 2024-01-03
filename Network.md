@@ -1,4 +1,4 @@
-# How to create a multiplayer game ?
+**How to create a multiplayer game ?**
 
 First, you need to know whether you want to use our protocol or not.
 If you want to use our protocol, [click here](#create-a-multiplayer-game-with-our-protocol). \
