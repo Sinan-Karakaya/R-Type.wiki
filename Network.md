@@ -11,7 +11,9 @@ You must use the client and server provided with the Runtime or create your own,
 
 When creating your game, the network will allow you to carry out several communications between a client and the server. \
 ## Connection of a player, assign an entity
+When launching the ServerNetworkHandler, it retrieves all the entities having the **Controllable** component. These entities represent players for the ServerNetworkHandler.
 
+When a player connects, an entity will be assigned to them. This entity will be drawn from the list of entities retrieved when the server is launched.
 
 ## Send a player's position
 It is possible to send the player's position to the server in this way:
@@ -29,6 +31,7 @@ end
 ```
 
 ## Send input to server
+
 
 ## Update entity for all clients
 
