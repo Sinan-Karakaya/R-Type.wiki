@@ -10,11 +10,15 @@ Our network protocol works via UDP with a Packet system. Its overall operation a
 You must use the client and server provided with the Runtime or create your own, implementing the ClientNetworkHandler and the ServerNetworkHandler. [Learn more about the NetworkHandler](https://github.com/Sinan-Karakaya/R-Type/wiki/Runtime#network-integration).
 
 When creating your game, the network will allow you to carry out several communications between a client and the server. \
+## Connection of a player, assign an entity
+
+
 ## Send a player's position
 It is possible to send the player's position to the server in this way:
 ```Lua
 sendPosToServer(e) -- e corresponding to entity
 ```
+Note: Only the position of the entity assigned to the player is taken into account when sending position
 
 When a position is received by the server, the `onEntityMove` function is called. It must be located in the script corresponding to the entity to be correctly called. \
 The position of the entity is not automatically updated if the script attached to the entity contains an `onEntityMove` function.
@@ -23,5 +27,9 @@ function onEntityMove(e, x, y, dx, dy)
     -- do some stuff with new position, like assign position to entity
 end
 ```
+
+## Send input to server
+
+## Update entity for all clients
 
 # Create your own protocol and implement it
