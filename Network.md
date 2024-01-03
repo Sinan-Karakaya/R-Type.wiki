@@ -51,4 +51,6 @@ networkSendEntityUpdateToAll(entity)
 ```
 The client side update is done automatically.
 
+Currently, the client has no way of knowing if its packets have been received by the server. However, this is not expected to be done immediately.
+
 # Create your own protocol and implement it
