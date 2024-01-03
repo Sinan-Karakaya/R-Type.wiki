@@ -18,7 +18,7 @@ When a player connects, an entity will be assigned to them. This entity will be 
 ## Send a player's position
 It is possible to send the player's position to the server in this way:
 ```Lua
-sendPosToServer(e) -- e corresponding to entity
+networkSendPosToServer(e) -- e corresponding to entity
 ```
 Note: Only the position of the entity assigned to the player is taken into account when sending position
 
@@ -29,9 +29,20 @@ function onEntityMove(e, x, y, dx, dy)
     -- do some stuff with new position, like assign position to entity
 end
 ```
+On the other hand, if no script implements the onEntityMove function, the server, by default, changes the player's position for server.
 
 ## Send input to server
-
+It is also possible to directly report to the server that a player has performed an action.
+```Lua
+networkSendInputToServer("input")
+```
+The input can be whatever you want, there is no limitation in the name. \
+When an input is received by the server, the `onClientInput` function is called. This function must be located in a script linked to the player entity for it to work.
+```Lua
+function onClientInput(entity, input)
+    -- Do some stuff
+end
+```
 
 ## Update entity for all clients
 
