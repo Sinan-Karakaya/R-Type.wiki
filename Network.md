@@ -45,5 +45,10 @@ end
 ```
 
 ## Update entity for all clients
+You can update an entity on the server side and broadcast its change to all connected clients.
+```Lua
+networkSendEntityUpdateToAll(entity)
+```
+The client side update is done automatically.
 
 # Create your own protocol and implement it
