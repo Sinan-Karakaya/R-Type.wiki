@@ -1,3 +1,91 @@
+# How it's work ?
+
+ECS System
+
+# Components
+
+This is all componements available for entities
+
+## Transform
+```C++
+sf::Vector2f position;
+sf::Vector2f rotation;
+sf::Vector2f scale;
+```
+Define position of entity
+
+## Tag
+```C++
+char tag[256] = {0};
+Utils::UUID uuid = {0};
+```
+Give an identifier to an entity
+
+## Script
+```C++
+char paths[6][256] = {0};
+sf::Clock clock;
+```
+To add some lua scripts to an entity.
+Paths format is **filename.lua** .
+
+## RigidBody
+```C++
+float mass = 1.f;
+sf::Vector2f velocity = sf::Vector2f(0, 0);
+sf::Vector2f acceleration = sf::Vector2f(0, 0);
+bool useGravity = false;
+bool isKinematic = false;
+```
+To do some physics.
+If useGravity is set to true, PhysicSystem interact with entity.
+
+## Drawable
+```C++
+sf::Sprite sprite;
+sf::Texture texture;
+sf::FloatRect rect = sf::FloatRect(0, 0, 100, 100);
+char path[256] = {0};
+bool isLoaded = false;
+bool isCollidable = false;
+
+bool isAnimated = false;
+bool autoPlay = false;
+int frameCount = 0;
+int currentFrame = 0;
+float frameDuration = 0.f;
+float leftDecal = 0.f;
+float startPosition = 0.f;
+sf::Clock clock;
+```
+Texture file must be a PNG file.
+Add sprite to entity.
+If isAnimated is set to true, AnimationSystem interact with entity.
+
+## CircleShape
+```C++
+sf::CircleShape circle = sf::CircleShape(10);
+bool isCollidable = false;
+```
+To add circle shape.
+
+## Controllable
+```C++
+std::unordered_map<std::string, sf::Keyboard::Key> inputs;
+
+bool isServerControl = false;
+bool isActive = false;
+```
+To add input detection to your entity.
+
+## IAControllable
+```C++
+bool isActive = false;
+char scriptPath[256] = {0};
+sf::Clock clock;
+```
+Use this component to add a script and be able to easily activate/deactivate the operation of your entity.
+
 # Network integration
 
 It is possible to make a multiplayer game using Runtime.
