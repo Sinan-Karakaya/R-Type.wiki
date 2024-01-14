@@ -407,7 +407,7 @@ end
 
 ## Project Settings
 
-You can chnage some settings by exploring this little window in the right bottom corner of the editor as follow :
+You can change some settings by exploring the right bottom corner of the editor as follow :
 
 project-settings.png
 ![script](https://github.com/Sinan-Karakaya/R-Type/assets/34922832/150100bc-c05c-4434-84c3-e02324d1406e)
