@@ -472,33 +472,75 @@ end
 
 #### restartClockAnimation
 
+```lua
+    -- Permise lua to restart the clock of the animation
+    restartClockAnimation(e)
+```
+
 #### getElapsedTimeAnimation
+
+````lua
+    -- Permise lua to get the time since the script is loaded for animation
+    getElapsedTimeAnimation(e)
+````
 
 #### restartClockScript
 
+```lua
+    -- Permise lua to restart the clock of the script
+    restartClockScript(e)
+```
+
 #### getElapsedTimeScript
 
-#### getElapsedTimeIAControllable
+```lua
+    -- Permise lua to get the time since the script is loaded for script
+    getElapsedTimeScript(e)
+```
 
 #### restartClockIAControllable
 
-### Network Functions
+```lua
+    -- Permise lua to restart the clock of the IAControllable
+    restartClockIAControllable(e)
+```
 
-#### networkSendPosToServer
+#### getElapsedTimeIAControllable
 
-#### networkSendInputToServer
-
-#### networkSendEntityUpdateToAll
+```lua
+    -- Permise lua to get the time since the script is loaded for IAControllable
+    getElapsedTimeIAControllable(e)
+```
 
 ### Others functions
 
 #### triggerEvent
 
+```lua
+    -- Permise lua to trigger an event, the string passed in parameter will be the name of the event
+    triggerEvent("event")
+```
+
 #### destroyEntity
+
+``` lua
+    -- Permise lua to destroy an entity, that will call the function onDestroy of the script of the entity destroyed
+    destroyEntity(e)
+```
 
 #### addPrefab
 
+```lua
+    -- Permise lua to add a prefab to the scene, the string passed in parameter will be the name of the prefab
+    addPrefab("prefab")
+```
+
 #### playSound
+
+```lua
+    -- Permise lua to play a sound, the string passed in parameter will be the name of the sound
+    playSound("sound")
+```
 
 ## Project Settings
 
