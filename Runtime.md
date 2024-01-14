@@ -38,4 +38,5 @@ The init and destroy are not called and must be called if necessary (outside of 
 ## I don't want to create my own NetworkHandler
 
 No problem !
-To make it easier for you to create an online game, we offer our own NetworkHandler, one for the client, one for the server. These NetworkHandler follow our protocol available [here](https://github.com/Sinan-Karakaya/R-Type/blob/main/docs/rfc-42656.txt)
+To make it easier for you to create an online game, we offer our own NetworkHandler, one for the client, one for the server. These NetworkHandler follow our protocol available [here](https://github.com/Sinan-Karakaya/R-Type/blob/main/docs/rfc-42656.txt).
+Also see [network wiki](https://github.com/Sinan-Karakaya/R-Type/wiki/Network).
