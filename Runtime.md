@@ -2,6 +2,25 @@
 
 ECS System
 
+# project.json
+```JSON
+{
+    "disabledSystems": [],
+    "isMultiplayer": true,
+    "name": "r-type-networked-game",
+    "runtimeVersion": "0.2",
+    "startScene": "assets/scenes/default.json"
+}
+```
+The project.json is the basis of all your projects with our game engine. \
+It contains important information for the project to work perfectly.
+
+**DisabledSystems**: List of all systems you want disabled (only works with hardcoded ones) \
+**isMultiplayer**: Define if your game is a multiplayer game \
+**name**: It's pretty self-explanatory \
+**runtimeVersion**: Runtime version, currently 0.2 \
+**startScene**: Path to the first scene to be loaded by the runtime 
+
 # Components
 
 This is all componements available for entities
