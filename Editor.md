@@ -13,6 +13,7 @@ In this tutorial you will see how to use the editor to create **entities**, **pr
 - [How to configure your entity ?](#how-to-configure-your-entity)
 - [What is a prefab ?](#what-is-a-prefab)
 - [How to add a script to your entity ?](#how-to-add-a-script-to-your-entity)
+- [Project Settings](#project-settings)
 - [Some shortcuts](#some-shortcuts)
 - [All Components](#all-components)
 
