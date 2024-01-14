@@ -86,6 +86,26 @@ sf::Clock clock;
 ```
 Use this component to add a script and be able to easily activate/deactivate the operation of your entity.
 
+## CollisionBox
+```C++
+float width = 0.f;
+float height = 0.f;
+```
+Define a collision box
+
+## UIRectangleElement
+Not used for now
+
+## Text
+```C++
+sf::Text text;
+
+char fontPath[256] = {0};
+char content[1024] = {0};
+int fontSize = 0;
+```
+Create a text. Font path must be in this format: **font.ttf / font.otf**.
+
 # Network integration
 
 It is possible to make a multiplayer game using Runtime.
