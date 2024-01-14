@@ -419,7 +419,57 @@ function update(e)
 end
 ```
 
-### Usefull Functions
+## Usefull Functions
+
+### Getters
+
+- getComponentTransform
+
+- getComponentRigidBody
+
+- getComponentTag
+
+- getComponentText
+
+- getComponentDrawable
+
+- getCameraSize
+
+- getInput
+
+- getDrawable
+
+### clocks
+
+- restartClockAnimation
+
+- getElapsedTimeAnimation
+
+- restartClockScript
+
+- getElapsedTimeScript
+
+- getElapsedTimeIAControllable
+
+- restartClockIAControllable
+
+### Network Functions
+
+- networkSendPosToServer
+
+- networkSendInputToServer
+
+- networkSendEntityUpdateToAll
+
+### Others functions
+
+- triggerEvent
+
+- destroyEntity
+
+- addPrefab
+
+- playSound
 
 ## Project Settings
 
