@@ -425,6 +425,11 @@ end
 
 - getComponentTransform
 
+```lua
+    -- Basically all entities have their own Transform component by default
+    getComponentTransform(e)
+```
+
 - getComponentRigidBody
 
 - getComponentTag
