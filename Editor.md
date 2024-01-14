@@ -427,22 +427,46 @@ end
 
 ```lua
     -- Basically all entities have their own Transform component by default
+    -- Permise lua to get the content of the transform component
     getComponentTransform(e)
 ```
 
 - getComponentRigidBody
 
-- getComponentTag
+```lua
+    -- Permise lua to get the content of the rigidbody component
+    getComponentRigidBody(e)
+```
 
 - getComponentText
 
+```lua
+    -- Permise lua to get the content of the text component
+    getComponentText(e)
+```
+
 - getComponentDrawable
+
+```lua
+    -- Permise lua to get the content of the drawable component
+    getComponentDrawable(e)
+```
 
 - getCameraSize
 
+```lua
+    -- Permise lua to get the content of the camera
+    getCameraSize()
+```
+
 - getInput
 
-- getDrawable
+```lua
+    -- Permise lua to get an input form the game, you first have to pass the entity and then the key of the input
+    if getInput(e, "moveDown") then
+
+    end
+```
 
 ### clocks
 
