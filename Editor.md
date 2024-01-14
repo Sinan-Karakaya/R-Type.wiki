@@ -423,7 +423,7 @@ end
 
 ### Getters
 
-- getComponentTransform
+#### getComponentTransform
 
 ```lua
     -- Basically all entities have their own Transform component by default
@@ -431,35 +431,35 @@ end
     getComponentTransform(e)
 ```
 
-- getComponentRigidBody
+#### getComponentRigidBody
 
 ```lua
     -- Permise lua to get the content of the rigidbody component
     getComponentRigidBody(e)
 ```
 
-- getComponentText
+#### getComponentText
 
 ```lua
     -- Permise lua to get the content of the text component
     getComponentText(e)
 ```
 
-- getComponentDrawable
+#### getComponentDrawable
 
 ```lua
     -- Permise lua to get the content of the drawable component
     getComponentDrawable(e)
 ```
 
-- getCameraSize
+#### getCameraSize
 
 ```lua
     -- Permise lua to get the content of the camera
     getCameraSize()
 ```
 
-- getInput
+#### getInput
 
 ```lua
     -- Permise lua to get an input form the game, you first have to pass the entity and then the key of the input
@@ -470,35 +470,35 @@ end
 
 ### clocks
 
-- restartClockAnimation
+#### restartClockAnimation
 
-- getElapsedTimeAnimation
+#### getElapsedTimeAnimation
 
-- restartClockScript
+#### restartClockScript
 
-- getElapsedTimeScript
+#### getElapsedTimeScript
 
-- getElapsedTimeIAControllable
+#### getElapsedTimeIAControllable
 
-- restartClockIAControllable
+#### restartClockIAControllable
 
 ### Network Functions
 
-- networkSendPosToServer
+#### networkSendPosToServer
 
-- networkSendInputToServer
+#### networkSendInputToServer
 
-- networkSendEntityUpdateToAll
+#### networkSendEntityUpdateToAll
 
 ### Others functions
 
-- triggerEvent
+#### triggerEvent
 
-- destroyEntity
+#### destroyEntity
 
-- addPrefab
+#### addPrefab
 
-- playSound
+#### playSound
 
 ## Project Settings
 
