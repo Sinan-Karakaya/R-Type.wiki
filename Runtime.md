@@ -106,6 +106,21 @@ int fontSize = 0;
 ```
 Create a text. Font path must be in this format: **font.ttf / font.otf**.
 
+# Systems
+
+Some systems are implemented hard. If you want to create more, create your own [lua scripts](#Scripting)!
+
+## Moveable system
+Handles the movement of scripts, circleshapes and texts based on the **Transform** component
+
+## Animation System
+Handle animation for entities with the **Drawable** component and the **isAnimated** option to true.
+
+## Physic System
+Adds gravity to entities with the **RigidBody** component and the **useGravity** option to true.
+
+# Scripting
+
 # Network integration
 
 It is possible to make a multiplayer game using Runtime.
