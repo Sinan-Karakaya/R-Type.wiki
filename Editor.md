@@ -14,6 +14,7 @@ In this tutorial you will see how to use the editor to create **entities**, **pr
 - [What is a prefab ?](#what-is-a-prefab)
 - [How to add a script to your entity ?](#how-to-add-a-script-to-your-entity)
 - [Project Settings](#project-settings)
+- [Usefull Functions](#usefull-functions)
 - [Some shortcuts](#some-shortcuts)
 - [All Components](#all-components)
 
@@ -345,7 +346,7 @@ function update(e)
 
 The **Script** component is a component that allows you to add a script to your entity.
 
-You can get a one information about the script of your entity in your script.
+You can get one information about the script of your entity.
 Thanks to this component you can also restart the clock of your script or get the time since the script is loaded.
 
 ```lua
@@ -405,6 +406,20 @@ function update(e)
 end
 
 ```
+
+### Text
+
+The **Text** component allow you to display some text.
+
+You can set the content of this one to change it.
+
+```lua
+function update(e)
+    setText("I don't like potatoes ;(")
+end
+```
+
+### Usefull Functions
 
 ## Project Settings
 
