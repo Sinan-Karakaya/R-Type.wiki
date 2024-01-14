@@ -140,6 +140,10 @@ Adds gravity to entities with the **RigidBody** component and the **useGravity**
 
 # Scripting
 
+It is possible to add lua scripts to entities.
+
+Concerning the list of functions linking the lua and the runtime, the functions called by the runtime to the lua, go [here](https://github.com/Sinan-Karakaya/R-Type/wiki/Editor#how-to-add-a-script-to-your-entity).
+
 # Network integration
 
 It is possible to make a multiplayer game using Runtime.
