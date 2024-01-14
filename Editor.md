@@ -468,7 +468,7 @@ end
     end
 ```
 
-### clocks
+### Clocks
 
 #### restartClockAnimation
 
