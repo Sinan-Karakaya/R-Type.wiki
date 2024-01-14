@@ -54,3 +54,8 @@ The client side update is done automatically.
 Currently, the client has no way of knowing if its packets have been received by the server. However, this is not expected to be done immediately.
 
 # Create your own protocol and implement it
+
+You can create your own implementation of your own protocol.
+To do this, you must create one or more classes inheriting from **NetworkHandler**.
+
+More information on this point [here](https://github.com/Sinan-Karakaya/R-Type/wiki/Runtime#network-integration)
