@@ -18,7 +18,7 @@ class CustomNetworkHandler : public NetworkHandler
 
 ## How does the NetworkHandler work?
 
-Voici la classe NetworkHandler, comme vous pouvez le voir il s'agit d'une interface.
+Here is the NetworkHandler class, as you can see it is an interface.
 ```C++
 class NetworkHandler
 {
